@@ -1,0 +1,5 @@
+*.sql.gz
+*.zip
+*.pdf
+.DS_Store
+redflag_transactions.sql
